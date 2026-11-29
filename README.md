@@ -1,37 +1,41 @@
-# Software Quality Engineering Labs
+# Software Quality Engineering – Lab Submissions
 
-## Student Information
+This repository contains all completed Software Quality Engineering (SQE) laboratory work, organized according to the semester submission guidelines using Selenium WebDriver with Python.
 
-- **Course:** Software Quality Engineering
+## Student & Course Information
+
+- **Course Name:** Software Quality Engineering
 - **Student Name:** Muhammad Haris
-- **Registration/ID Number:** BSE-24F-618
-- **Semester:** 5th
-- **Section:** BSSE 5B
-- **Lab Instructor:** Hassan Raza
-- **Instructor GitHub:** [Hassan-Raza0](https://github.com/Hassan-Raza0)
-
-## Repository Description
-
-This repository contains my complete Software Quality Engineering semester lab assignments, source code, practical tasks, screenshots, test cases, and execution results.
-
-## Lab Index
-
-| Lab | Description | 
-|---|---|---|
-| Lab 01 | Practical Tasks | 
-| Lab 02 | Practical Tasks | 
-| Lab 03 | Practical Tasks | 
-| Lab 04 | Practical Tasks | 
-| Lab 05 | Practical Tasks | 
+- **Registration Number:** BSE-24F-618
+- **Semester & Section:** 5th Semester
+- **Lab Instructor:** Hassan Raza ([@Hassan-Raza0](https://github.com/Hassan-Raza0))
 
 ## Repository Structure
 
-Each lab contains separate folders for tasks and outputs.
+```text
+Software-Quality-Engineering-Labs/
+├── README.md
+├── Lab-01/
+│   ├── Tasks/
+│   │   ├── Task-01/
+│   │   ├── Task-02/
+│   │   ├── Task-03/
+│   │   └── Task-04/
+│   └── Output/
+│       ├── screenshots/
+│       └── results/
+├── Lab-02/
+├── Lab-03/
+├── Lab-04/
+└── Lab-05/
+```
 
-- `Tasks/` – Source code, scripts, and assignments.
-- `Output/screenshots/` – Execution screenshots.
-- `Output/results/` – Test results and reports.
+## Completed Labs
 
----
-
-**Maintained by:** Muhammad Haris
+| Lab | Topic | Tasks Included | Description |
+| --- | --- | --- | --- |
+| **Lab-01** | Browser Automation & Navigation | `Task-01` – `Task-04` (`lab01_exercise_03.py` – `lab01_exercise_06.py`) | Opening multiple websites in Chrome, navigating browser history (`back`, `forward`), verifying page refresh, and running a complete navigation test. |
+| **Lab-02** | Web Element Locators | `Task-01` – `Task-04` (`lab02_exercise_03.py` – `lab02_exercise_06.py`) | Counting links on Wikipedia by tag name, locating login fields using ID, Name, CSS Selector, and XPath, finding text inputs with CSS selectors, and locating table cells via XPath. |
+| **Lab-03** | Form Controls & Interactions | `Task-01` – `Task-04` (`lab03_exercise_03.py` – `lab03_exercise_06.py`) | Filling and verifying a registration form, verifying checkbox toggle states, testing radio button selection, and selecting dropdown options by text, index, and value. |
+| **Lab-04** | Alerts & Dialog Handling | `Task-01` – `Task-04` (`lab04_exercise_01.py` – `lab04_exercise_03.py`, `lab04_task.py`) | Handling simple alerts, confirm dialogs (dismissal and result verification), prompt dialogs with text input, and combining all three alert types. |
+| **Lab-05** | Synchronization & Waits | `Task-01` – `Task-04` (`lab05_exercise_01.py`, `lab05_exercise_02.py`, `lab05_task_01.py`, `lab05_task_02.py`) | Using implicit wait, explicit wait (`WebDriverWait` and `expected_conditions`), interacting with dynamically enabled/visible buttons, and comparing implicit vs. explicit wait timings. |
