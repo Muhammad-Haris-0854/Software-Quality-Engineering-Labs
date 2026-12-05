@@ -1,0 +1,69 @@
+============================================================
+Software Quality Engineering - Lab 01 Results
+============================================================
+Student Name        : Muhammad Haris
+Registration Number : BSE-24F-618
+Course              : Software Quality Engineering
+Lab                 : Lab 01 - Browser Automation & Navigation
+============================================================
+
+Task 01: Three Website Navigation (lab01_exercise_03.py)
+------------------------------------------------------------
+Objective : Open Google, GitHub, and Selenium websites sequentially,
+            print their titles and URLs, then navigate back twice
+            and forward once.
+Status    : Executed in Chrome WebDriver.
+            - Website 1: Google (https://www.google.com/)
+            - Website 2: GitHub (https://github.com/)
+            - Website 3: Selenium (https://www.selenium.dev/)
+            - Back twice and forward once navigation tested.
+Screenshot: Output/screenshots/task-01-output.png
+
+Task 02: Browser History Navigation (lab01_exercise_04.py)
+------------------------------------------------------------
+Objective : Open three websites one by one and verify browser
+            history using back() and forward().
+Observed Terminal Output:
+  Name: Muhammad Haris
+  ID: BSE-24F-618
+  Lab 01 - Exercise 4
+  ------------------------------
+  Title after back twice: Google
+  Title after forward once: GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub
+Screenshot: Output/screenshots/task-02-output.png
+
+Task 03: Refresh Verification (lab01_exercise_05.py)
+------------------------------------------------------------
+Objective : Open https://www.selenium.dev, capture page title
+            before and after refresh(), and verify they match.
+Observed Terminal Output:
+  Name: Muhammad Haris
+  ID: BSE-24F-618
+  Lab 01 - Exercise 5
+  ------------------------------
+  Title before refresh: Selenium
+  Title after refresh: Selenium
+  Title is same before and after refresh
+Screenshot: Output/screenshots/task-03-output.png
+
+Task 04: Complete Navigation Test (lab01_exercise_06.py)
+------------------------------------------------------------
+Objective : Maximize browser window, visit Google and GitHub,
+            and verify back(), forward(), and refresh() titles.
+Observed Terminal Output:
+  Name: Muhammad Haris
+  ID: BSE-24F-618
+  Lab 01 - Exercise 6
+  ------------------------------
+  First website title: Google
+  First website url: https://www.google.com/
+  Second website title: GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub
+  Second website url: https://github.com/
+  Title after back: Google
+  Title after forward: GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub
+  Title after refresh: GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub
+Screenshot: Output/screenshots/task-04-output.png
+
+============================================================
+Summary: All 4 Lab 01 tasks completed and verified.
+============================================================
