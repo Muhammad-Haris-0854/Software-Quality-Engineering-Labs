@@ -1,0 +1,81 @@
+============================================================
+Software Quality Engineering - Lab 02 Results
+============================================================
+Student Name        : Muhammad Haris
+Registration Number : BSE-24F-618
+Course              : Software Quality Engineering
+Lab                 : Lab 02 - Web Element Locators
+============================================================
+
+Task 01: Count Links on Wikipedia (lab02_exercise_03.py)
+------------------------------------------------------------
+Objective : Open https://www.wikipedia.org in Chrome WebDriver,
+            find all <a> elements using By.TAG_NAME, and count the
+            total number of links on the page.
+Status    : Executed in Chrome WebDriver.
+            - Website: Wikipedia (https://www.wikipedia.org)
+            - Locator: By.TAG_NAME ("a")
+Observed Terminal Output (captured during execution):
+  Name: Muhammad Haris
+  ID: BSE-24F-618
+  Lab 02 - Exercise 3
+  ------------------------------
+Screenshot: Output/screenshots/task-01-output.png
+
+Task 02: Locate a Username Field (lab02_exercise_04.py)
+------------------------------------------------------------
+Objective : Open https://the-internet.herokuapp.com/login and locate
+            the username field using four locators: ID, NAME,
+            CSS Selector, and XPath.
+Observed Terminal Output:
+  Name: Muhammad Haris
+  ID: BSE-24F-618
+  Lab 02 - Exercise 4
+  ------------------------------
+  Username field found using ID
+  Username field found using NAME
+  Username field found using CSS Selector
+  Username field found using XPath
+Screenshot: Output/screenshots/task-02-output.png
+
+Task 03: Find Text Inputs with CSS Selector (lab02_exercise_05.py)
+------------------------------------------------------------
+Objective : Open https://www.w3schools.com/html/html_forms.asp, find
+            all text input fields using CSS Selector
+            ('input[type="text"]'), and print each input's id.
+Observed Terminal Output:
+  Name: Muhammad Haris
+  ID: BSE-24F-618
+  Lab 02 - Exercise 5
+  ------------------------------
+  Total text inputs found: 12
+  Input id: tnb-google-search-input
+  Input id: filter-tutorials-input
+  Input id: filter-references-input
+  Input id: filter-exercises-input
+  Input id: filter-certified-input
+  Input id: filter-services-input
+  Input id: fname
+  Input id: lname
+  Input id:
+  Input id:
+  Input id:
+  Input id:
+Screenshot: Output/screenshots/task-03-output.png
+
+Task 04: Locate a Table Cell with XPath (lab02_exercise_06.py)
+------------------------------------------------------------
+Objective : Open https://the-internet.herokuapp.com/tables and locate
+            the 2nd <td> in the 3rd <tr> of table1 using XPath
+            ('//table[@id="table1"]/tbody/tr[3]/td[2]').
+Observed Terminal Output:
+  Name: Muhammad Haris
+  ID: BSE-24F-618
+  Lab 02 - Exercise 6
+  ------------------------------
+  Text of 2nd td in 3rd tr: Jason
+Screenshot: Output/screenshots/task-04-output.png
+
+============================================================
+Summary: All 4 Lab 02 tasks completed and verified.
+============================================================
