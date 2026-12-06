@@ -1,0 +1,77 @@
+============================================================
+Software Quality Engineering - Lab 04 Results
+============================================================
+Student Name        : Muhammad Haris
+Registration Number : BSE-24F-618
+Course              : Software Quality Engineering
+Lab                 : Lab 04 - Alerts & Dialog Handling
+============================================================
+
+Task 01: Simple Alert (lab04_exercise_01.py)
+------------------------------------------------------------
+Objective : Open https://demoqa.com/alerts in Chrome WebDriver,
+            click the simple alert button, wait for the alert,
+            capture its text, and accept it.
+Observed Terminal Output:
+  Name: Muhammad Haris
+  ID: BSE-24F-618
+  Lab 04 - Exercise 1
+  ------------------------------
+  Alert text: You clicked a button
+  Alert accepted.
+Screenshot: Output/screenshots/task-01-output.png
+
+Task 02: Confirm Dialog (lab04_exercise_02.py)
+------------------------------------------------------------
+Objective : Open https://demoqa.com/alerts, trigger the confirm
+            dialog, print the confirmation prompt text, dismiss
+            it, and verify the resulting text displayed on the page.
+Observed Terminal Output:
+  Name: Muhammad Haris
+  ID: BSE-24F-618
+  Lab 04 - Exercise 2
+  ------------------------------
+  Confirm text: Do you confirm action?
+  Page result: You selected Cancel
+Screenshot: Output/screenshots/task-02-output.png
+
+Task 03: Prompt Dialog (lab04_exercise_03.py)
+------------------------------------------------------------
+Objective : Open https://demoqa.com/alerts, trigger the prompt
+            dialog, enter "Muhammad Haris", accept it, and verify
+            the student name appears in the page response text.
+Observed Terminal Output:
+  Name: Muhammad Haris
+  ID: BSE-24F-618
+  Lab 04 - Exercise 3
+  ------------------------------
+  Prompt message: Please enter your name
+  Prompt response: You entered Muhammad Haris
+  Name appears in the response text
+Screenshot: Output/screenshots/task-03-output.png
+
+Task 04: Handle All Three Alert Types (lab04_task.py)
+------------------------------------------------------------
+Objective : Open https://demoqa.com/alerts and sequentially
+            handle simple alert (accept), confirm dialog (dismiss),
+            and prompt dialog (enter name and accept), verifying
+            all page responses.
+Observed Terminal Output:
+  Name: Muhammad Haris
+  ID: BSE-24F-618
+  Lab 04 - Lab Task
+  ------------------------------
+  Simple alert text: You clicked a button
+  Simple alert accepted.
+  ------------------------------
+  Confirm text: Do you confirm action?
+  Confirm result on page: You selected Cancel
+  ------------------------------
+  Prompt message: Please enter your name
+  Prompt response on page: You entered Muhammad Haris
+  Name appears in the response text
+Screenshot: Output/screenshots/task-04-output.png
+
+============================================================
+Summary: All 4 Lab 04 tasks completed and verified.
+============================================================

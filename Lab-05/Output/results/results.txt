@@ -1,0 +1,76 @@
+============================================================
+Software Quality Engineering - Lab 05 Results
+============================================================
+Student Name        : Muhammad Haris
+Registration Number : BSE-24F-618
+Course              : Software Quality Engineering
+Lab                 : Lab 05 - Synchronization & Waits
+============================================================
+
+Task 01: Implicit Wait (lab05_exercise_01.py)
+------------------------------------------------------------
+Objective : Configure a 10-second implicit wait on Chrome WebDriver,
+            open https://demoqa.com/dynamic-properties, locate the
+            "enableAfter" button, and print its text.
+Observed Terminal Output:
+  Name: Muhammad Haris
+  ID: BSE-24F-618
+  Lab 05 - Exercise 1
+  ------------------------------
+  Button text: Will enable 5 seconds
+Screenshot: Output/screenshots/task-01-output.png
+
+Task 02: Explicit Wait (lab05_exercise_02.py)
+------------------------------------------------------------
+Objective : Open https://demoqa.com/dynamic-properties, use
+            WebDriverWait with element_to_be_clickable for
+            "enableAfter" and visibility_of_element_located for
+            "colorChange", and verify both interactions.
+Observed Terminal Output:
+  Name: Muhammad Haris
+  ID: BSE-24F-618
+  Lab 05 - Exercise 2
+  ------------------------------
+  Button clicked after it became clickable.
+  Color change element visible: Color Change
+Screenshot: Output/screenshots/task-02-output.png
+
+Task 03: Explicit Wait on Dynamic Buttons (lab05_task_01.py)
+------------------------------------------------------------
+Objective : Open https://demoqa.com/dynamic-properties and apply
+            explicit waits for "enableAfter" (clickable),
+            "visibleAfter" (visible & clickable), and "colorChange"
+            (visible), printing status after each action.
+Observed Terminal Output:
+  Name: Muhammad Haris
+  ID: BSE-24F-618
+  Lab 05 - Task 1
+  ------------------------------
+  Button 1 (Will enable 5 seconds) is clickable now
+  Button 1 clicked
+  Button 2 (Visible After 5 Seconds) is visible now
+  Button 2 clicked
+  Color change button is visible: Color Change
+Screenshot: Output/screenshots/task-03-output.png
+
+Task 04: Implicit Wait vs Explicit Wait Timing (lab05_task_02.py)
+------------------------------------------------------------
+Objective : Measure and compare the time taken by implicit wait
+            versus explicit wait to locate the "visibleAfter"
+            button on https://demoqa.com/dynamic-properties.
+Observed Terminal Output:
+  Name: Muhammad Haris
+  ID: BSE-24F-618
+  Lab 05 - Task 2
+  ------------------------------
+  Implicit wait time: 5.02 seconds
+  Explicit wait time: 5.36 seconds
+  ------------------------------
+  Comparison:
+  Implicit wait is set one time and works for all find_element calls.
+  Explicit wait waits for one specific condition (like visible or clickable).
+Screenshot: Output/screenshots/task-04-output.png
+
+============================================================
+Summary: All 4 Lab 05 tasks completed and verified.
+============================================================
