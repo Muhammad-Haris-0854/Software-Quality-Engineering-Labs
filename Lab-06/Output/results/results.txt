@@ -1,0 +1,50 @@
+============================================================
+Software Quality Engineering - Lab 06 Results
+============================================================
+Student Name        : Muhammad Haris
+Registration Number : BSE-24F-618
+Course              : Software Quality Engineering
+Lab                 : Lab 06 - Screenshot Capture & Test Evidence
+============================================================
+
+Task 01: Three Website Screenshots (Lab06_Task16_three_website_screenshots.py)
+------------------------------------------------------------
+Objective : Open Wikipedia, Python.org, and GitHub sequentially in
+            Chrome WebDriver and save full-page screenshots for each.
+Observed Terminal Output:
+  Screenshot saved: wikipedia_screenshot.png
+  Screenshot saved: python_screenshot.png
+  Screenshot saved: github_screenshot.png
+Generated Files:
+  - Output/screenshots/wikipedia_screenshot.png
+  - Output/screenshots/python_screenshot.png
+  - Output/screenshots/github_screenshot.png
+Screenshot: Output/screenshots/task-01-output.png
+
+Task 02: Header Element Screenshot (Lab06_Task17_header_screenshot.py)
+------------------------------------------------------------
+Objective : Open https://www.python.org, wait for the element with
+            ID "header", and capture an element-level screenshot.
+Observed Terminal Output:
+  selenium.common.exceptions.TimeoutException: Message:
+  (Timed out waiting 15s for element with By.ID "header" on python.org)
+Screenshot: Output/screenshots/task-02-output.png
+
+Task 03: Timestamped Screenshot on Failure (Lab06_Task18_timestamped_screenshot_on_failure.py)
+------------------------------------------------------------
+Objective : Implement a custom unittest.TextTestResult subclass
+            (ScreenshotTestResult) that captures a timestamped
+            screenshot when a test fails or errors, and run a
+            sample test checking Google's page title.
+Observed Terminal Output:
+  test_google_title (__main__.WebsiteTests.test_google_title) ... ok
+
+  ----------------------------------------------------------------------
+  Ran 1 test in 4.630s
+
+  OK
+Screenshot: Output/screenshots/task-03-output.png
+
+============================================================
+Summary: All 3 Lab 06 scripts executed and outputs recorded.
+============================================================

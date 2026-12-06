@@ -1,0 +1,48 @@
+============================================================
+Software Quality Engineering - Lab 07 Results
+============================================================
+Student Name        : Muhammad Haris
+Registration Number : BSE-24F-618
+Course              : Software Quality Engineering
+Lab                 : Lab 07 - Form Validation & Negative Testing
+============================================================
+
+Task 01: Required Fields Empty Validation (Lab07_Task19_required_fields_empty.py)
+------------------------------------------------------------
+Objective : Open https://demoqa.com/automation-practice-form,
+            attempt to submit the form with empty required fields,
+            and inspect browser checkValidity() and validationMessage.
+Observed Terminal Output:
+  selenium.common.exceptions.ElementClickInterceptedException
+  (Submit button click was intercepted on the page)
+Screenshot: Output/screenshots/task-01-output.png
+
+Task 02: Phone Number Validation (Lab07_Task20_phone_number_validation.py)
+------------------------------------------------------------
+Objective : Open https://demoqa.com/automation-practice-form, enter
+            mixed alphabetical/numeric input ("abc123xyz") into the
+            userNumber field, inspect accepted value, and save
+            screenshot evidence.
+Observed Terminal Output:
+  Entered value: abc123xyz
+  Value accepted by field: abc123xyz
+  OBSERVATION: Alphabetical characters were not blocked by the field.
+  Evidence saved: task20_phone_validation.png
+Generated File:
+  - Output/screenshots/task20_phone_validation.png
+Screenshot: Output/screenshots/task-02-output.png
+
+Task 03: Password Confirmation Template (Lab07_Task21_password_confirmation_template.py)
+------------------------------------------------------------
+Objective : Template script to test mismatched password and
+            confirmPassword fields on a registration form and
+            capture validation error evidence.
+Observed Terminal Output:
+  The form URL or field locator must be updated: Message:
+  (Placeholder URL https://example.com/register does not contain
+   "password" / "confirmPassword" fields)
+Screenshot: Output/screenshots/task-03-output.png
+
+============================================================
+Summary: All 3 Lab 07 scripts executed and outputs recorded.
+============================================================
