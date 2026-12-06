@@ -1,0 +1,82 @@
+============================================================
+Software Quality Engineering - Lab 03 Results
+============================================================
+Student Name        : Muhammad Haris
+Registration Number : BSE-24F-618
+Course              : Software Quality Engineering
+Lab                 : Lab 03 - Form Controls & Interactions
+============================================================
+
+Task 01: Registration Form Basics (lab03_exercise_03.py)
+------------------------------------------------------------
+Objective : Open https://demoqa.com/automation-practice-form in
+            Chrome WebDriver, fill in First Name, Last Name, Email,
+            select the Male gender radio button, enter Mobile number,
+            and verify all entered/selected values.
+Observed Terminal Output:
+  Name: Muhammad Haris
+  ID: BSE-24F-618
+  Lab 03 - Exercise 3
+  ------------------------------
+  First name: Muhammad
+  Last name: Haris
+  Email: muhammadharis@example.com
+  Gender selected: True
+  Mobile: 3001234567
+Screenshot: Output/screenshots/task-01-output.png
+
+Task 02: Checkbox State Verification (lab03_exercise_04.py)
+------------------------------------------------------------
+Objective : Open https://the-internet.herokuapp.com/checkboxes,
+            capture the initial state of the first checkbox, toggle
+            it twice, and verify it returns to its original state.
+Observed Terminal Output:
+  Name: Muhammad Haris
+  ID: BSE-24F-618
+  Lab 03 - Exercise 4
+  ------------------------------
+  Initial state: False
+  State after first click: True
+  State after second click: False
+  Checkbox returned to its original state
+Screenshot: Output/screenshots/task-02-output.png
+
+Task 03: Radio Button Selection (lab03_exercise_05.py)
+------------------------------------------------------------
+Objective : Open https://demoqa.com/automation-practice-form, select
+            the Male and Female radio buttons sequentially via their
+            labels, and verify mutually exclusive selection states
+            for Male, Female, and Other.
+Observed Terminal Output:
+  Name: Muhammad Haris
+  ID: BSE-24F-618
+  Lab 03 - Exercise 5
+  ------------------------------
+  After selecting Male:
+  Male selected: True
+  Female selected: False
+  Other selected: False
+  After selecting Female:
+  Male selected: False
+  Female selected: True
+  Other selected: False
+Screenshot: Output/screenshots/task-03-output.png
+
+Task 04: Dropdown Selection (lab03_exercise_06.py)
+------------------------------------------------------------
+Objective : Open https://the-internet.herokuapp.com/dropdown, wrap
+            the <select> element with Selenium Select, and select
+            options by visible text, index, and value.
+Observed Terminal Output:
+  Name: Muhammad Haris
+  ID: BSE-24F-618
+  Lab 03 - Exercise 6
+  ------------------------------
+  Selected by text: Option 1
+  Selected by index: Option 2
+  Selected by value: Option 1
+Screenshot: Output/screenshots/task-04-output.png
+
+============================================================
+Summary: All 4 Lab 03 tasks completed and verified.
+============================================================
